@@ -1,10 +1,10 @@
 # FPL-anbefaling – Susanne
 
-GW15 · frist lør 12.12. kl. 13:30 · horisont GW15–GW19 · oppdatert 07.12.2026 17:21
+GW16 · frist lør 19.12. kl. 11:00 · horisont GW16–GW20 · oppdatert 15.12.2026 17:45
 
-- **Beste bytte:** N.Jackson → Haaland (+9,0 EP over 5 runder)
-- **Kaptein:** Wirtz (12,0 EP (x2) · LEE(H))
-- **Bank:** £11,1m (salgspris = dagens pris)
+- **Beste bytte:** Calafiori → Hill (+7,7 EP over 5 runder)
+- **Kaptein:** Haaland (12,7 EP (x2) · HUL(H))
+- **Bank:** £2,5m (salgspris = dagens pris)
 - **Gratisbytter:** 1 (estimert fra historikk)
 
 
@@ -12,37 +12,37 @@ GW15 · frist lør 12.12. kl. 13:30 · horisont GW15–GW19 · oppdatert 07.12.2
 
 | Bytte | Pos | Pris | Gevinst neste | Gevinst 5 r. | Nye spillers kamper |
 |---|---|---|---|---|---|
-| N.Jackson → Haaland | FWD | 7,1 → 15,8 | +1,6 | +9,0 | CHE(H) HUL(H) NEW(B) EVE(B) TOT(H) |
-| Calafiori → Hill | DEF | 5,7 → 5,8 | +1,4 | +7,5 | ARS(B) COV(H) TOT(B) CRY(B) AVL(H) |
-| Mbeumo → Gibbs-White | MID | 7,7 → 7,9 | +1,6 | +7,2 | SUN(B) EVE(H) MUN(B) NEW(B) FUL(H) |
-| Calafiori → Gabriel | DEF | 5,7 → 8,2 | +1,4 | +6,9 | BOU(H) MUN(H) CRY(B) FUL(B) IPS(H) |
-| Mbeumo → B.Fernandes | MID | 7,7 → 11,6 | +1,6 | +6,8 | CRY(B) ARS(B) NFO(H) SUN(H) BHA(B) |
-| Gvardiol → Hill | DEF | 5,5 → 5,8 | +1,2 | +6,8 | ARS(B) COV(H) TOT(B) CRY(B) AVL(H) |
-| Gvardiol → Gabriel | DEF | 5,5 → 8,2 | +1,2 | +6,2 | BOU(H) MUN(H) CRY(B) FUL(B) IPS(H) |
-| N.Jackson → McBurnie | FWD | 7,1 → 5,6 | +1,3 | +6,0 | TOT(H) MCI(B) LIV(H) LEE(H) SUN(B) |
+| Calafiori → Hill | DEF | 5,6 → 5,9 | +2,3 | +7,7 | COV(H) TOT(B) CRY(B) AVL(H) BHA(B) |
+| Van Hecke → Hill | DEF | 5,3 → 5,9 | +2,7 | +7,4 | COV(H) TOT(B) CRY(B) AVL(H) BHA(B) |
+| Gvardiol → Hill | DEF | 5,5 → 5,9 | +1,8 | +6,4 | COV(H) TOT(B) CRY(B) AVL(H) BHA(B) |
+| Mbeumo → Gibbs-White | MID | 7,6 → 8,0 | +1,4 | +5,4 | EVE(H) MUN(B) NEW(B) FUL(H) HUL(H) |
+| Calafiori → Bogle | DEF | 5,6 → 4,9 | +1,6 | +5,2 | FUL(H) AVL(B) HUL(B) EVE(H) MCI(H) |
+| Van Hecke → Bogle | DEF | 5,3 → 4,9 | +2,1 | +4,8 | FUL(H) AVL(B) HUL(B) EVE(H) MCI(H) |
+| Mbeumo → Ødegaard | MID | 7,6 → 6,6 | +1,1 | +4,1 | MUN(H) CRY(B) FUL(B) IPS(H) BRE(H) |
+| Hall → Hill | DEF | 5,2 → 5,9 | +1,4 | +3,9 | COV(H) TOT(B) CRY(B) AVL(H) BHA(B) |
 
-Beste to bytter samlet: N.Jackson → Haaland og Calafiori → Hill. Netto 12,5 EP (inkl. -4 for ekstra bytte).
+Beste to bytter samlet: Calafiori → Hill og Mbeumo → Gibbs-White. Netto 9,1 EP (inkl. -4 for ekstra bytte).
 
 
 ## Svakeste ledd i laget
 
 | Spiller | Pos | Lag | £ | EP neste | EP 5 r. | EP/£ | Eid | Form | Flagg | Neste kamper |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Calafiori | DEF | ARS | 5,7 | 2,6 | 12,6 | 2,21 | 41,9% | 0,8 | overpresterer | BOU(H) MUN(H) CRY(B) FUL(B) IPS(H) |
-| Gvardiol | DEF | MCI | 5,5 | 2,8 | 13,3 | 2,42 | 17,8% | 2,8 | overpresterer | CHE(H) HUL(H) NEW(B) EVE(B) TOT(H) |
-| Hall | DEF | NEW | 5,2 | 3,8 | 15,8 | 3,04 | 17,1% | 4,0 | overpresterer | IPS(B) BRE(B) MCI(H) NFO(H) CHE(B) |
-| Mbeumo | MID | MUN | 7,7 | 4,0 | 17,3 | 2,25 | 13,3% | 2,0 | - | CRY(B) ARS(B) NFO(H) SUN(H) BHA(B) |
-| Van Hecke | DEF | TOT | 5,3 | 4,4 | 17,6 | 3,32 | 24,2% | 3,8 | overpresterer | HUL(B) LIV(B) BOU(H) BHA(H) MCI(B) |
-| N.Jackson | FWD | AVL | 7,1 | 4,1 | 17,7 | 2,49 | 33,4% | 3,6 | - | COV(B) CHE(B) LEE(H) LIV(H) BOU(B) |
+| Calafiori | DEF | ARS | 5,6 | 2,9 | 13,4 | 2,40 | 40,4% | 1,6 | overpresterer | MUN(H) CRY(B) FUL(B) IPS(H) BRE(H) |
+| Van Hecke | DEF | TOT | 5,3 | 2,5 | 13,8 | 2,60 | 23,5% | 3,0 | tvil/skade, overpresterer | LIV(B) BOU(H) BHA(H) MCI(B) FUL(B) |
+| Gvardiol | DEF | MCI | 5,5 | 3,4 | 14,8 | 2,69 | 17,5% | 3,4 | overpresterer | HUL(H) NEW(B) EVE(B) TOT(H) LEE(B) |
+| Hall | DEF | NEW | 5,2 | 3,8 | 17,2 | 3,31 | 17,6% | 5,0 | overpresterer | BRE(B) MCI(H) NFO(H) CHE(B) MUN(B) |
+| Mbeumo | MID | MUN | 7,6 | 3,9 | 18,6 | 2,45 | 12,3% | 2,8 | - | ARS(B) NFO(H) SUN(H) BHA(B) NEW(H) |
+| Evanilson | FWD | BOU | 6,7 | 4,7 | 20,1 | 3,00 | 31,2% | 3,8 | overpresterer | COV(H) TOT(B) CRY(B) AVL(H) BHA(B) |
 
 
 ## Kaptein
 
 | Spiller | EP neste (x2) | Neste kamper |
 |---|---|---|
-| Wirtz | 12,0 | LEE(H) TOT(H) HUL(B) AVL(B) COV(H) |
-| Barnes | 11,9 | IPS(B) BRE(B) MCI(H) NFO(H) CHE(B) |
-| Calvert-Lewin | 10,8 | LIV(B) FUL(H) AVL(B) HUL(B) EVE(H) |
+| Haaland | 12,7 | HUL(H) NEW(B) EVE(B) TOT(H) LEE(B) |
+| Calvert-Lewin | 11,7 | FUL(H) AVL(B) HUL(B) EVE(H) MCI(H) |
+| Wirtz | 11,0 | TOT(H) HUL(B) AVL(B) COV(H) SUN(B) |
 
 
 ## Chip-vinduer
@@ -52,53 +52,53 @@ Ingen dobbelt- eller blankrunder de neste 8 rundene, så ingen tydelige chip-vin
 
 ## Wildcard og Free Hit
 
-Budsjett: £114,4m (lagverdi + bank). Chips brukt så langt: bboost (GW1), wildcard (GW4), 3xc (GW7), freehit (GW9). Sjekk i appen hvilke chips du har igjen.
+Budsjett: £106,1m (lagverdi + bank). Chips brukt så langt: bboost (GW1), wildcard (GW4), 3xc (GW7), freehit (GW9). Sjekk i appen hvilke chips du har igjen.
 
 
 ### Wildcard-lag
 
-Beste lag for de neste 5 rundene. Forventet 301,3 EP mot 278,5 for dagens lag: +22,8 EP, 8 spillere byttes.
+Beste lag for de neste 5 rundene. Forventet 294,3 EP mot 280,6 for dagens lag: +13,7 EP, 7 spillere byttes.
 
 | Rolle | Spiller | Pos | Lag | £ | EP 5 r. | Neste kamper |
 |---|---|---|---|---|---|---|
-| Start | Tzolakis | GK | HUL | 4,7 | 22,7 | TOT(H) MCI(B) LIV(H) LEE(H) SUN(B) |
-| Start | De Cuyper | DEF | BHA | 5,7 | 21,2 | EVE(H) IPS(H) FUL(B) TOT(B) MUN(H) |
-| Start | Hill | DEF | BOU | 5,8 | 20,1 | ARS(B) COV(H) TOT(B) CRY(B) AVL(H) |
-| Start | Vuskovic | DEF | BHA | 5,4 | 19,8 | EVE(H) IPS(H) FUL(B) TOT(B) MUN(H) |
-| Start | Wirtz (C) | MID | LIV | 8,0 | 27,2 | LEE(H) TOT(H) HUL(B) AVL(B) COV(H) |
-| Start | Barnes | MID | NEW | 6,4 | 25,5 | IPS(B) BRE(B) MCI(H) NFO(H) CHE(B) |
-| Start | Gibbs-White | MID | NFO | 7,9 | 24,6 | SUN(B) EVE(H) MUN(B) NEW(B) FUL(H) |
-| Start | B.Fernandes | MID | MUN | 11,6 | 24,2 | CRY(B) ARS(B) NFO(H) SUN(H) BHA(B) |
-| Start | Haaland | FWD | MCI | 15,8 | 26,7 | CHE(H) HUL(H) NEW(B) EVE(B) TOT(H) |
-| Start | Calvert-Lewin | FWD | LEE | 6,3 | 25,9 | LIV(B) FUL(H) AVL(B) HUL(B) EVE(H) |
-| Start | McBurnie | FWD | HUL | 5,6 | 23,7 | TOT(H) MCI(B) LIV(H) LEE(H) SUN(B) |
-| Benk | Verbruggen | GK | BHA | 4,8 | 21,5 | EVE(H) IPS(H) FUL(B) TOT(B) MUN(H) |
-| Benk | Gabriel | DEF | ARS | 8,2 | 19,5 | BOU(H) MUN(H) CRY(B) FUL(B) IPS(H) |
-| Benk | Silva | DEF | BOU | 5,2 | 19,4 | ARS(B) COV(H) TOT(B) CRY(B) AVL(H) |
-| Benk | Tavernier | MID | BOU | 7,0 | 23,7 | ARS(B) COV(H) TOT(B) CRY(B) AVL(H) |
+| Start | Tzolakis | GK | HUL | 4,7 | 24,0 | MCI(B) LIV(H) LEE(H) SUN(B) NFO(B) |
+| Start | Hill | DEF | BOU | 5,9 | 21,2 | COV(H) TOT(B) CRY(B) AVL(H) BHA(B) |
+| Start | De Cuyper | DEF | BHA | 5,7 | 20,2 | IPS(H) FUL(B) TOT(B) MUN(H) BOU(H) |
+| Start | Gabriel | DEF | ARS | 8,3 | 18,6 | MUN(H) CRY(B) FUL(B) IPS(H) BRE(H) |
+| Start | Wirtz | MID | LIV | 8,1 | 24,8 | TOT(H) HUL(B) AVL(B) COV(H) SUN(B) |
+| Start | Gibbs-White | MID | NFO | 8,0 | 24,0 | EVE(H) MUN(B) NEW(B) FUL(H) HUL(H) |
+| Start | Barnes | MID | NEW | 6,5 | 23,6 | BRE(B) MCI(H) NFO(H) CHE(B) MUN(B) |
+| Start | Tavernier | MID | BOU | 6,9 | 22,9 | COV(H) TOT(B) CRY(B) AVL(H) BHA(B) |
+| Start | Groß | MID | BHA | 6,3 | 22,9 | IPS(H) FUL(B) TOT(B) MUN(H) BOU(H) |
+| Start | Haaland (C) | FWD | MCI | 15,8 | 28,0 | HUL(H) NEW(B) EVE(B) TOT(H) LEE(B) |
+| Start | Calvert-Lewin | FWD | LEE | 6,4 | 24,2 | FUL(H) AVL(B) HUL(B) EVE(H) MCI(H) |
+| Benk | Trafford | GK | LEE | 5,2 | 21,0 | FUL(H) AVL(B) HUL(B) EVE(H) MCI(H) |
+| Benk | Bogle | DEF | LEE | 4,9 | 18,6 | FUL(H) AVL(B) HUL(B) EVE(H) MCI(H) |
+| Benk | Silva | DEF | BOU | 5,2 | 18,3 | COV(H) TOT(B) CRY(B) AVL(H) BHA(B) |
+| Benk | Mateta | FWD | CRY | 6,4 | 21,7 | SUN(B) ARS(H) BOU(H) BRE(B) CHE(H) |
 
 
 ### Free Hit-lag
 
-Beste lag for kun GW15 (Free Hit gjelder én runde). Forventet 66,9 EP mot 61,8 for dagens lag: +5,1 EP, 9 spillere byttes.
+Beste lag for kun GW16 (Free Hit gjelder én runde). Forventet 67,9 EP mot 64,1 for dagens lag: +3,8 EP, 7 spillere byttes.
 
 | Rolle | Spiller | Pos | Lag | £ | EP neste | Neste kamper |
 |---|---|---|---|---|---|---|
-| Start | Tzolakis | GK | HUL | 4,7 | 5,1 | TOT(H) MCI(B) LIV(H) LEE(H) SUN(B) |
-| Start | De Cuyper | DEF | BHA | 5,7 | 4,6 | EVE(H) IPS(H) FUL(B) TOT(B) MUN(H) |
-| Start | Van Hecke | DEF | TOT | 5,3 | 4,4 | HUL(B) LIV(B) BOU(H) BHA(H) MCI(B) |
-| Start | Vuskovic | DEF | BHA | 5,4 | 4,3 | EVE(H) IPS(H) FUL(B) TOT(B) MUN(H) |
-| Start | Wirtz (C) | MID | LIV | 8,0 | 6,0 | LEE(H) TOT(H) HUL(B) AVL(B) COV(H) |
-| Start | Barnes | MID | NEW | 6,4 | 6,0 | IPS(B) BRE(B) MCI(H) NFO(H) CHE(B) |
-| Start | Gibbs-White | MID | NFO | 7,9 | 5,7 | SUN(B) EVE(H) MUN(B) NEW(B) FUL(H) |
-| Start | B.Fernandes | MID | MUN | 11,6 | 5,6 | CRY(B) ARS(B) NFO(H) SUN(H) BHA(B) |
-| Start | Haaland | FWD | MCI | 15,8 | 5,7 | CHE(H) HUL(H) NEW(B) EVE(B) TOT(H) |
-| Start | Calvert-Lewin | FWD | LEE | 6,3 | 5,4 | LIV(B) FUL(H) AVL(B) HUL(B) EVE(H) |
-| Start | McBurnie | FWD | HUL | 5,6 | 5,4 | TOT(H) MCI(B) LIV(H) LEE(H) SUN(B) |
-| Benk | Roefs | GK | SUN | 4,8 | 4,9 | NFO(H) CRY(H) EVE(B) MUN(B) HUL(H) |
-| Benk | Mukiele | DEF | SUN | 5,3 | 4,3 | NFO(H) CRY(H) EVE(B) MUN(B) HUL(H) |
-| Benk | Hume | DEF | SUN | 4,1 | 4,3 | NFO(H) CRY(H) EVE(B) MUN(B) HUL(H) |
-| Benk | Rudoni | MID | COV | 5,1 | 5,2 | AVL(H) BOU(B) CHE(H) BRE(H) LIV(B) |
+| Start | Tzolakis | GK | HUL | 4,7 | 5,1 | MCI(B) LIV(H) LEE(H) SUN(B) NFO(B) |
+| Start | Hill | DEF | BOU | 5,9 | 5,2 | COV(H) TOT(B) CRY(B) AVL(H) BHA(B) |
+| Start | De Cuyper | DEF | BHA | 5,7 | 4,8 | IPS(H) FUL(B) TOT(B) MUN(H) BOU(H) |
+| Start | Bogle | DEF | LEE | 4,9 | 4,6 | FUL(H) AVL(B) HUL(B) EVE(H) MCI(H) |
+| Start | Wirtz | MID | LIV | 8,1 | 5,5 | TOT(H) HUL(B) AVL(B) COV(H) SUN(B) |
+| Start | Tavernier | MID | BOU | 6,9 | 5,4 | COV(H) TOT(B) CRY(B) AVL(H) BHA(B) |
+| Start | Groß | MID | BHA | 6,3 | 5,4 | IPS(H) FUL(B) TOT(B) MUN(H) BOU(H) |
+| Start | Gibbs-White | MID | NFO | 8,0 | 5,3 | EVE(H) MUN(B) NEW(B) FUL(H) HUL(H) |
+| Start | Barnes | MID | NEW | 6,5 | 5,2 | BRE(B) MCI(H) NFO(H) CHE(B) MUN(B) |
+| Start | Haaland (C) | FWD | MCI | 15,8 | 6,4 | HUL(H) NEW(B) EVE(B) TOT(H) LEE(B) |
+| Start | Calvert-Lewin | FWD | LEE | 6,4 | 5,8 | FUL(H) AVL(B) HUL(B) EVE(H) MCI(H) |
+| Benk | Trafford | GK | LEE | 5,2 | 4,9 | FUL(H) AVL(B) HUL(B) EVE(H) MCI(H) |
+| Benk | Silva | DEF | BOU | 5,2 | 4,5 | COV(H) TOT(B) CRY(B) AVL(H) BHA(B) |
+| Benk | O'Nien | DEF | SUN | 3,9 | 4,3 | CRY(H) EVE(B) MUN(B) HUL(H) LIV(H) |
+| Benk | Mateta | FWD | CRY | 6,4 | 5,1 | SUN(B) ARS(H) BOU(H) BRE(B) CHE(H) |
 
 Laget er et regnestykke, ikke en garanti: sjekk skader og pressekonferanser før du bruker en chip.
 
@@ -110,58 +110,58 @@ Laget er et regnestykke, ikke en garanti: sjekk skader og pressekonferanser før
 
 | Spiller | Pos | Lag | £ | EP neste | EP 5 r. | EP/£ | Eid | Form | Neste kamper |
 |---|---|---|---|---|---|---|---|---|---|
-| Muniz | FWD | FUL | 5,3 | 5,0 | 22,6 | 4,26 | 0,9% | 6,8 | BRE(H) LEE(B) BHA(H) ARS(H) NFO(B) |
-| McBurnie | FWD | HUL | 5,6 | 5,4 | 23,7 | 4,24 | 3,1% | 7,8 | TOT(H) MCI(B) LIV(H) LEE(H) SUN(B) |
-| Calvert-Lewin | FWD | LEE | 6,3 | 5,4 | 25,9 | 4,11 | 24,1% | 7,8 | LIV(B) FUL(H) AVL(B) HUL(B) EVE(H) |
-| Barry | FWD | EVE | 5,7 | 4,6 | 21,6 | 3,78 | 11,1% | 4,2 | BHA(B) NFO(B) SUN(H) MCI(H) LEE(B) |
-| Thomas-Asante | FWD | COV | 5,0 | 4,0 | 17,5 | 3,50 | 1,0% | 5,0 | AVL(H) BOU(B) CHE(H) BRE(H) LIV(B) |
+| Muniz | FWD | FUL | 5,3 | 4,7 | 21,2 | 4,01 | 1,1% | 5,8 | LEE(B) BHA(H) ARS(H) NFO(B) TOT(H) |
+| Calvert-Lewin | FWD | LEE | 6,4 | 5,8 | 24,2 | 3,79 | 26,8% | 6,6 | FUL(H) AVL(B) HUL(B) EVE(H) MCI(H) |
+| Barry | FWD | EVE | 5,7 | 4,9 | 21,2 | 3,72 | 11,3% | 3,8 | NFO(B) SUN(H) MCI(H) LEE(B) AVL(H) |
+| McBurnie | FWD | HUL | 5,6 | 3,6 | 19,3 | 3,45 | 3,4% | 7,0 | MCI(B) LIV(H) LEE(H) SUN(B) NFO(B) |
+| Mateta | FWD | CRY | 6,4 | 5,1 | 21,7 | 3,39 | 3,1% | 6,6 | SUN(B) ARS(H) BOU(H) BRE(B) CHE(H) |
 
 
 ### Midtbane
 
 | Spiller | Pos | Lag | £ | EP neste | EP 5 r. | EP/£ | Eid | Form | Neste kamper |
 |---|---|---|---|---|---|---|---|---|---|
-| Rudoni | MID | COV | 5,1 | 5,2 | 22,6 | 4,43 | 3,8% | 7,5 | AVL(H) BOU(B) CHE(H) BRE(H) LIV(B) |
-| Williams-Barnett | MID | TOT | 4,4 | 4,4 | 18,4 | 4,18 | 0,6% | 4,5 | HUL(B) LIV(B) BOU(H) BHA(H) MCI(B) |
-| Barnes | MID | NEW | 6,4 | 6,0 | 25,5 | 3,98 | 21,3% | 8,2 | IPS(B) BRE(B) MCI(H) NFO(H) CHE(B) |
-| Longstaff | MID | LEE | 4,8 | 3,9 | 18,6 | 3,87 | 0,2% | 6,0 | LIV(B) FUL(H) AVL(B) HUL(B) EVE(H) |
-| Alysson | MID | AVL | 5,0 | 4,2 | 18,3 | 3,66 | 1,7% | 6,6 | COV(B) CHE(B) LEE(H) LIV(H) BOU(B) |
+| Rudoni | MID | COV | 5,1 | 4,7 | 21,0 | 4,12 | 4,6% | 6,4 | BOU(B) CHE(H) BRE(H) LIV(B) IPS(B) |
+| Lewis-Potter | MID | BRE | 5,6 | 4,7 | 21,5 | 3,83 | 3,3% | 6,4 | NEW(H) IPS(B) COV(B) CRY(H) ARS(B) |
+| Williams-Barnett | MID | TOT | 4,4 | 3,6 | 16,7 | 3,80 | 0,7% | 4,0 | LIV(B) BOU(H) BHA(H) MCI(B) FUL(B) |
+| Alysson | MID | AVL | 5,0 | 4,1 | 18,6 | 3,71 | 1,9% | 6,0 | CHE(B) LEE(H) LIV(H) BOU(B) EVE(B) |
+| Gomez | MID | BHA | 5,0 | 4,3 | 18,3 | 3,67 | 4,3% | 4,4 | IPS(H) FUL(B) TOT(B) MUN(H) BOU(H) |
 
 
 ### Forsvar
 
 | Spiller | Pos | Lag | £ | EP neste | EP 5 r. | EP/£ | Eid | Form | Neste kamper |
 |---|---|---|---|---|---|---|---|---|---|
-| Hume | DEF | SUN | 4,1 | 4,3 | 18,2 | 4,44 | 1,6% | 5,8 | NFO(H) CRY(H) EVE(B) MUN(B) HUL(H) |
-| O'Nien | DEF | SUN | 3,9 | 3,8 | 16,2 | 4,16 | 2,5% | 5,0 | NFO(H) CRY(H) EVE(B) MUN(B) HUL(H) |
-| Ajayi | DEF | HUL | 4,2 | 3,9 | 16,8 | 3,99 | 11,8% | 5,2 | TOT(H) MCI(B) LIV(H) LEE(H) SUN(B) |
-| Ajer | DEF | BRE | 4,6 | 4,0 | 17,8 | 3,88 | 5,1% | 5,2 | FUL(B) NEW(H) IPS(B) COV(B) CRY(H) |
-| Bogle | DEF | LEE | 4,9 | 3,7 | 18,3 | 3,73 | 11,8% | 2,8 | LIV(B) FUL(H) AVL(B) HUL(B) EVE(H) |
+| O'Nien | DEF | SUN | 3,9 | 4,3 | 17,5 | 4,49 | 2,7% | 5,6 | CRY(H) EVE(B) MUN(B) HUL(H) LIV(H) |
+| Hume | DEF | SUN | 4,1 | 4,2 | 17,1 | 4,18 | 2,0% | 5,4 | CRY(H) EVE(B) MUN(B) HUL(H) LIV(H) |
+| Ajayi | DEF | HUL | 4,2 | 3,5 | 17,5 | 4,17 | 11,8% | 6,0 | MCI(B) LIV(H) LEE(H) SUN(B) NFO(B) |
+| Bogle | DEF | LEE | 4,9 | 4,6 | 18,6 | 3,79 | 11,8% | 3,4 | FUL(H) AVL(B) HUL(B) EVE(H) MCI(H) |
+| Elvedi | DEF | LEE | 4,5 | 4,2 | 16,8 | 3,73 | 0,4% | 5,4 | FUL(H) AVL(B) HUL(B) EVE(H) MCI(H) |
 
 
 ### Keeper
 
 | Spiller | Pos | Lag | £ | EP neste | EP 5 r. | EP/£ | Eid | Form | Neste kamper |
 |---|---|---|---|---|---|---|---|---|---|
-| Tzolakis | GK | HUL | 4,7 | 5,1 | 22,7 | 4,82 | 14,2% | 6,2 | TOT(H) MCI(B) LIV(H) LEE(H) SUN(B) |
-| Verbruggen | GK | BHA | 4,8 | 4,7 | 21,5 | 4,47 | 26,7% | 5,8 | EVE(H) IPS(H) FUL(B) TOT(B) MUN(H) |
-| Roefs | GK | SUN | 4,8 | 4,9 | 21,3 | 4,43 | 2,2% | 6,4 | NFO(H) CRY(H) EVE(B) MUN(B) HUL(H) |
-| Kinsky | GK | TOT | 4,5 | 4,3 | 18,3 | 4,07 | 17,4% | 4,8 | HUL(B) LIV(B) BOU(H) BHA(H) MCI(B) |
-| Kelleher | GK | BRE | 5,0 | 4,0 | 18,1 | 3,63 | 5,9% | 4,6 | FUL(B) NEW(H) IPS(B) COV(B) CRY(H) |
+| Tzolakis | GK | HUL | 4,7 | 5,1 | 24,0 | 5,10 | 14,3% | 7,0 | MCI(B) LIV(H) LEE(H) SUN(B) NFO(B) |
+| Kelleher | GK | BRE | 5,0 | 4,6 | 20,9 | 4,17 | 6,3% | 6,4 | NEW(H) IPS(B) COV(B) CRY(H) ARS(B) |
+| Verbruggen | GK | BHA | 4,9 | 4,7 | 20,3 | 4,14 | 27,6% | 5,0 | IPS(H) FUL(B) TOT(B) MUN(H) BOU(H) |
+| Trafford | GK | LEE | 5,2 | 4,9 | 21,0 | 4,03 | 10,5% | 4,6 | FUL(H) AVL(B) HUL(B) EVE(H) MCI(H) |
+| Roefs | GK | SUN | 4,8 | 4,3 | 18,3 | 3,82 | 2,2% | 4,8 | CRY(H) EVE(B) MUN(B) HUL(H) LIV(H) |
 
 
 ## Differensialer (eid under 10 %)
 
 | Spiller | Pos | Lag | £ | EP neste | EP 5 r. | EP/£ | Eid | Form | Neste kamper |
 |---|---|---|---|---|---|---|---|---|---|
-| McBurnie | FWD | HUL | 5,6 | 5,4 | 23,7 | 4,24 | 3,1% | 7,8 | TOT(H) MCI(B) LIV(H) LEE(H) SUN(B) |
-| Rudoni | MID | COV | 5,1 | 5,2 | 22,6 | 4,43 | 3,8% | 7,5 | AVL(H) BOU(B) CHE(H) BRE(H) LIV(B) |
-| Muniz | FWD | FUL | 5,3 | 5,0 | 22,6 | 4,26 | 0,9% | 6,8 | BRE(H) LEE(B) BHA(H) ARS(H) NFO(B) |
-| Roefs | GK | SUN | 4,8 | 4,9 | 21,3 | 4,43 | 2,2% | 6,4 | NFO(H) CRY(H) EVE(B) MUN(B) HUL(H) |
-| Eze | MID | ARS | 6,2 | 4,3 | 20,6 | 3,32 | 1,3% | 6,0 | BOU(H) MUN(H) CRY(B) FUL(B) IPS(H) |
-| Hill | DEF | BOU | 5,8 | 3,9 | 20,1 | 3,47 | 9,5% | 6,2 | ARS(B) COV(H) TOT(B) CRY(B) AVL(H) |
-| Dewsbury-Hall | MID | EVE | 6,7 | 4,3 | 20,0 | 2,99 | 6,9% | 4,8 | BHA(B) NFO(B) SUN(H) MCI(H) LEE(B) |
-| Lewis-Potter | MID | BRE | 5,5 | 4,3 | 19,5 | 3,55 | 2,3% | 4,8 | FUL(B) NEW(H) IPS(B) COV(B) CRY(H) |
+| Mateta | FWD | CRY | 6,4 | 5,1 | 21,7 | 3,39 | 3,1% | 6,6 | SUN(B) ARS(H) BOU(H) BRE(B) CHE(H) |
+| Lewis-Potter | MID | BRE | 5,6 | 4,7 | 21,5 | 3,83 | 3,3% | 6,4 | NEW(H) IPS(B) COV(B) CRY(H) ARS(B) |
+| Muniz | FWD | FUL | 5,3 | 4,7 | 21,2 | 4,01 | 1,1% | 5,8 | LEE(B) BHA(H) ARS(H) NFO(B) TOT(H) |
+| Rudoni | MID | COV | 5,1 | 4,7 | 21,0 | 4,12 | 4,6% | 6,4 | BOU(B) CHE(H) BRE(H) LIV(B) IPS(B) |
+| Kelleher | GK | BRE | 5,0 | 4,6 | 20,9 | 4,17 | 6,3% | 6,4 | NEW(H) IPS(B) COV(B) CRY(H) ARS(B) |
+| Neto | MID | CHE | 6,5 | 4,5 | 20,6 | 3,17 | 4,5% | 6,0 | AVL(H) COV(B) IPS(B) NEW(H) CRY(B) |
+| O.Dango | MID | BRE | 6,3 | 4,4 | 20,0 | 3,17 | 2,4% | 7,0 | NEW(H) IPS(B) COV(B) CRY(H) ARS(B) |
+| Anthony | MID | BRE | 5,9 | 4,3 | 19,6 | 3,31 | 0,3% | 5,4 | NEW(H) IPS(B) COV(B) CRY(H) ARS(B) |
 
 
 ## Over- og underpresterere
@@ -173,34 +173,34 @@ Poeng så langt minus det xG/xA/xGC tilsier. Høy verdi = har hatt flaks (selg-r
 
 | Spiller | Pos | Lag | £ | Poeng | Forventet | Differanse |
 |---|---|---|---|---|---|---|
-| Vuskovic | DEF | BHA | 5,4 | 85 | 49,7 | +35,3 |
-| De Cuyper | DEF | BHA | 5,7 | 89 | 62,8 | +26,2 |
-| Ajer | DEF | BRE | 4,6 | 66 | 41,3 | +24,7 |
-| Mendy | DEF | HUL | 4,1 | 53 | 29,7 | +23,3 |
-| F.Kadıoğlu | DEF | BHA | 4,3 | 47 | 24,0 | +23,0 |
-| Verbruggen | GK | BHA | 4,8 | 80 | 58,0 | +22,0 |
+| Vuskovic | DEF | BHA | 5,5 | 89 | 53,1 | +35,9 |
+| Alysson | MID | AVL | 5,0 | 58 | 28,0 | +30,0 |
+| Mendy | DEF | HUL | 4,1 | 61 | 32,0 | +29,0 |
+| Muharemović | DEF | LEE | 5,4 | 79 | 52,6 | +26,4 |
+| Ajayi | DEF | HUL | 4,2 | 72 | 45,8 | +26,2 |
+| Ajer | DEF | BRE | 4,7 | 66 | 41,2 | +24,8 |
 
 
 ### Underpresterer (kjøp-kandidat)
 
 | Spiller | Pos | Lag | £ | Poeng | Forventet | Differanse |
 |---|---|---|---|---|---|---|
-| Lammens | GK | MUN | 4,7 | 28 | 42,9 | -14,9 |
-| Gonzalo | FWD | FUL | 5,7 | 27 | 40,5 | -13,5 |
-| Martinez | DEF | MUN | 4,8 | 10 | 23,1 | -13,1 |
-| Sels | GK | NFO | 4,9 | 35 | 48,0 | -13,0 |
-| Thiago | FWD | BRE | 7,7 | 39 | 50,5 | -11,5 |
-| Maguire | DEF | MUN | 4,5 | 20 | 31,4 | -11,4 |
+| Lammens | GK | MUN | 4,7 | 29 | 45,6 | -16,6 |
+| Gonzalo | FWD | FUL | 5,6 | 28 | 44,1 | -16,1 |
+| Maguire | DEF | MUN | 4,5 | 21 | 36,0 | -15,0 |
+| Thiago | FWD | BRE | 7,7 | 41 | 55,0 | -14,0 |
+| Sels | GK | NFO | 4,9 | 36 | 49,8 | -13,8 |
+| Martinez | DEF | MUN | 4,8 | 10 | 23,0 | -13,0 |
 
 
 ## Hva har lønnet seg i sesongen
 
 | Pos | Snittpris topp 15 | Snittpoeng topp 15 | Poeng per £m | Best poeng/£m |
 |---|---|---|---|---|
-| FWD | 7,1 | 58 | 8,2 | Barry (12,6) |
-| MID | 7,0 | 69 | 9,8 | Rudoni (13,5) |
-| DEF | 5,3 | 69 | 12,9 | Vuskovic (15,7) |
-| GK | 5,0 | 55 | 11,0 | Verbruggen (16,7) |
+| FWD | 6,9 | 63 | 9,1 | McBurnie (13,0) |
+| MID | 7,0 | 74 | 10,5 | Groß (14,6) |
+| DEF | 5,4 | 73 | 13,6 | Ajayi (17,1) |
+| GK | 5,0 | 59 | 11,8 | Tzolakis (17,9) |
 
 Høyt poeng/£m betyr at posisjonen gir mest igjen for pengene. Bruk det til å bestemme hvor du legger dyre spillere og hvor du sparer.
 
